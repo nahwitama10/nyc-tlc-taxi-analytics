@@ -1,0 +1,21 @@
+revenue_rank_2025,corridor,pu_zone,do_zone,pu_borough,do_borough,trips_2024,trips_2025,yoy_trips_pct,revenue_2024,revenue_2025,yoy_revenue_pct,avg_total_2025,median_duration_2025,avg_speed_2025
+1,JFK Airport -> Outside of NYC,JFK Airport,Outside of NYC,Queens,N/A,16450,16009,-2.68,2042274.75,1936714.67,-5.17,120.98,32.75,30.78
+2,JFK Airport -> Times Sq/Theatre District,JFK Airport,Times Sq/Theatre District,Queens,Manhattan,18815,16959,-9.86,1771889.57,1622620.67,-8.42,95.68,51.97,21.35
+3,LaGuardia Airport -> Times Sq/Theatre District,LaGuardia Airport,Times Sq/Theatre District,Queens,Manhattan,17408,16358,-6.03,1336517.86,1257375.38,-5.92,76.87,33.37,18.72
+4,Upper East Side South -> Upper East Side North,Upper East Side South,Upper East Side North,Manhattan,Manhattan,63545,69962,10.1,991250.91,1084549.58,9.41,15.5,6.48,9.75
+5,Upper East Side North -> Upper East Side South,Upper East Side North,Upper East Side South,Manhattan,Manhattan,56310,60475,7.4,902018.84,954855.34,5.86,15.79,7.2,8.65
+6,JFK Airport -> Midtown South,JFK Airport,Midtown South,Queens,Manhattan,10101,9708,-3.89,964391.25,941380.7,-2.39,96.97,43.93,24.14
+7,JFK Airport -> Clinton East,JFK Airport,Clinton East,Queens,Manhattan,10077,9199,-8.71,941394.07,876577.85,-6.89,95.29,51.88,21.61
+8,Times Sq/Theatre District -> LaGuardia Airport,Times Sq/Theatre District,LaGuardia Airport,Manhattan,Queens,11770,11394,-3.19,885916.03,872202.73,-1.55,76.55,31.67,22.1
+9,LaGuardia Airport -> Midtown Center,LaGuardia Airport,Midtown Center,Queens,Manhattan,10492,10577,0.81,778601.45,784032.6,0.7,74.13,30.52,19.85
+10,JFK Airport -> Midtown North,JFK Airport,Midtown North,Queens,Manhattan,7890,7882,-0.1,742556.55,751027.9,1.14,95.28,51.97,21.55
+11,Times Sq/Theatre District -> JFK Airport,Times Sq/Theatre District,JFK Airport,Manhattan,Queens,8299,7629,-8.07,767072.64,713184.79,-7.03,93.48,52.5,21.44
+12,JFK Airport -> Midtown Center,JFK Airport,Midtown Center,Queens,Manhattan,7979,7174,-10.09,763661.61,696280.34,-8.82,97.06,48.32,22.52
+13,JFK Airport -> Murray Hill,JFK Airport,Murray Hill,Queens,Manhattan,7514,6971,-7.23,716349.94,674190.1,-5.89,96.71,39.17,26.47
+14,JFK Airport -> East Chelsea,JFK Airport,East Chelsea,Queens,Manhattan,6897,6652,-3.55,659543.12,645924.6,-2.06,97.1,48.75,22.7
+15,Upper East Side South -> Upper East Side South,Upper East Side South,Upper East Side South,Manhattan,Manhattan,41663,45989,10.38,576082.3,635933.44,10.39,13.83,4.7,8.01
+16,Midtown Center -> Upper East Side North,Midtown Center,Upper East Side North,Manhattan,Manhattan,26149,27883,6.63,568680.01,628755.87,10.56,22.55,12.25,9.76
+17,Upper East Side North -> Upper East Side North,Upper East Side North,Upper East Side North,Manhattan,Manhattan,44925,47769,6.33,593965.4,627728.82,5.68,13.14,4.18,8.47
+18,Midtown Center -> LaGuardia Airport,Midtown Center,LaGuardia Airport,Manhattan,Queens,9089,8479,-6.71,659697.81,620047.23,-6.01,73.13,29.13,21.99
+19,JFK Airport -> Midtown East,JFK Airport,Midtown East,Queens,Manhattan,6603,6107,-7.51,628887.8,588972.4,-6.35,96.44,42.97,24.78
+20,Midtown Center -> Upper East Side South,Midtown Center,Upper East Side South,Manhattan,Manhattan,30674,32526,6.04,521282.01,582360.12,11.72,17.9,8.43,7.64

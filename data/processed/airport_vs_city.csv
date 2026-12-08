@@ -1,0 +1,5 @@
+period,trip_segment,total_trips,trip_share_pct,gross_revenue,revenue_share_pct,total_cbd_fee,avg_fare,avg_total_amount,avg_distance_mi,avg_duration_min,avg_speed_mph,cc_avg_tip_pct
+Q1 2024,Airport Trips,888808,9.66,69128624.68,27.33,0.0,56.27,77.78,13.44,35.63,24.16,21.81
+Q1 2024,City Trips,8312873,90.34,183804925.58,72.67,0.0,14.68,22.11,2.21,13.36,9.9,26.0
+Q1 2025,Airport Trips,863524,8.32,67033336.52,23.79,323773.25,55.87,77.63,13.18,35.05,23.99,22.88
+Q1 2025,City Trips,9515487,91.68,214740127.7,76.21,5247921.25,15.02,22.57,2.31,13.38,10.08,26.59

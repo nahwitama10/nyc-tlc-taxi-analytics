@@ -1,0 +1,2 @@
+raw_rows,clean_rows,dropped_rows,retention_pct,out_of_window_pickup,invalid_duration,non_positive_fare_or_total,invalid_distance,implausible_speed,negative_tip,extreme_fare_outlier
+20752804,19580692,1172112,94.35,46,42651,679680,510950,6174,690,267

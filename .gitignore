@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+
+# Raw data and local DuckDB database (reproducible via scripts)
+data/raw/
+data/warehouse.duckdb
+data/warehouse.duckdb.wal
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
